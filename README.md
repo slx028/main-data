@@ -1,6 +1,6 @@
 # nodes85+edges(p1-p4) — Chapter 2 historical social network dataset
 
-[![DOI](https://img.shields.io/badge/DOI-pending-lightgrey.svg)](#citation)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25792594.svg)](https://doi.org/10.5281/zenodo.25792594)
 
 Network dataset for Chapter 2 of the dissertation: an 85-node historical social
 network with four periods (P1–P4) and cumulative edge lists.
@@ -34,4 +34,11 @@ Edge tables share the columns `source`, `target`, `label_s`, `label_t`,
 ## Citation
 
 If you use this dataset, please cite it as described in
-[`CITATION.cff`](CITATION.cff). The Zenodo DOI is added here once minted.
+[`CITATION.cff`](CITATION.cff).
+
+**Concept DOI (all versions):** [10.5281/zenodo.25792594](https://doi.org/10.5281/zenodo.25792594)  
+**Version 1.0.0 DOI:** [10.5281/zenodo.25792595](https://doi.org/10.5281/zenodo.25792595)
+
+> Shi, Chang Hui. (2026). *nodes85+edges(p1-p4): 85-node, four-period historical
+> social network dataset for Chapter 2* (Version 1.0.0) [Data set]. Zenodo.
+> https://doi.org/10.5281/zenodo.25792594

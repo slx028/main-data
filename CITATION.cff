@@ -11,6 +11,11 @@ authors:
     alias: "slx028"
 repository-code: "https://github.com/slx028/main-data"
 url: "https://github.com/slx028/main-data"
+doi: "10.5281/zenodo.25792594"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25792595"
+    description: "Version 1.0.0 DOI"
 abstract: >-
   Excel workbook containing the Chapter 2 historical social network dataset:
   85 nodes with biographical and official-career attributes, geographic
