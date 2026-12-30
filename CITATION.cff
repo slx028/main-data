@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "nodes85+edges(p1-p4): 85-node, four-period historical social network dataset for Chapter 2"
+version: "1.0.0"
+date-released: 2026-12-30
+license: CC-BY-4.0
+authors:
+  - family-names: "Shi"
+    given-names: "Chang Hui"
+    alias: "slx028"
+repository-code: "https://github.com/slx028/main-data"
+url: "https://github.com/slx028/main-data"
+abstract: >-
+  Excel workbook containing the Chapter 2 historical social network dataset:
+  85 nodes with biographical and official-career attributes, geographic
+  coordinates, cumulative edge lists, and period-specific node and edge
+  tables for four periods (P1-P4).
+keywords:
+  - social network analysis
+  - historical social network
+  - Buddhist studies
+  - Tang dynasty
+  - network data
+  - dissertation

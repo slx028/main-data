@@ -1,0 +1,28 @@
+{
+  "title": "nodes85+edges(p1-p4): 85-node, four-period historical social network dataset for Chapter 2",
+  "description": "Excel workbook containing the Chapter 2 historical social network dataset. The workbook includes 85 nodes (nodes_total) with biographical and official-career attributes, node geographic coordinates (nodes_坐标), three cumulative edge lists (edges_746, edges_607, edges_352), and period-specific node and edge tables for four periods (P1: 23 nodes / 45 edges; P2: 65 / 219; P3: 57 / 253; P4: 44 / 229). Edge tables record source, target, labels, relationship_type, relationship_dir and period. See README.md in the repository for sheet-by-sheet documentation.",
+  "creators": [
+    {
+      "name": "Shi, Chang Hui"
+    }
+  ],
+  "keywords": [
+    "social network analysis",
+    "historical social network",
+    "Buddhist studies",
+    "Tang dynasty",
+    "network data",
+    "dissertation"
+  ],
+  "license": "cc-by-4.0",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/slx028/cgsc_dissertation",
+      "relation": "isPartOf",
+      "resource_type": "software"
+    }
+  ]
+}
