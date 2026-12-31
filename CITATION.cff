@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "nodes85+edges(p1-p4): 85-node, four-period historical social network dataset for Chapter 2"
-version: "1.0.0"
-date-released: 2026-12-30
+title: "nodes85+edges(p1-p4): 85-node, four-period historical social network dataset for Chapters 1–2"
+version: "1.1.0"
+date-released: 2026-12-31
 license: CC-BY-4.0
 authors:
   - family-names: "Shi"
@@ -12,19 +12,20 @@ authors:
 repository-code: "https://github.com/slx028/main-data"
 url: "https://github.com/slx028/main-data"
 doi: "10.5281/zenodo.25792594"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25792595"
-    description: "Version 1.0.0 DOI"
 abstract: >-
-  Excel workbook containing the Chapter 2 historical social network dataset:
-  85 nodes with biographical and official-career attributes, geographic
-  coordinates, cumulative edge lists, and period-specific node and edge
-  tables for four periods (P1-P4).
+  Dataset underlying the quantitative sections of the dissertation
+  "Chengguan's Huayan Indra-net Hermeneutics: Doctrine and Framework"
+  (Chapters 1, 2 and 9). Contains an 85-node table (46 monks, 30 officials,
+  9 emperors), 746 directed relation records, 352 deduplicated undirected
+  edges across four periods (P1-P4), node geographies and status codes, plus
+  CBETA search exports and per-scripture counts. The official edge table is
+  edges_746 (746 records); edges_352 is the deduplicated table, and the two
+  must not be interchanged. The dataset is licensed CC BY 4.0; the cbeta/
+  subset is provided under CC BY-NC-SA 4.0.
 keywords:
-  - social network analysis
+  - Huayan Buddhism
+  - Chengguan
+  - Indra's net
   - historical social network
-  - Buddhist studies
-  - Tang dynasty
-  - network data
-  - dissertation
+  - Tang dynasty Buddhism
+  - CBETA

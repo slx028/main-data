@@ -1,23 +1,23 @@
 {
-  "title": "nodes85+edges(p1-p4): 85-node, four-period historical social network dataset for Chapter 2",
-  "description": "Excel workbook containing the Chapter 2 historical social network dataset. The workbook includes 85 nodes (nodes_total) with biographical and official-career attributes, node geographic coordinates (nodes_坐标), three cumulative edge lists (edges_746, edges_607, edges_352), and period-specific node and edge tables for four periods (P1: 23 nodes / 45 edges; P2: 65 / 219; P3: 57 / 253; P4: 44 / 229). Edge tables record source, target, labels, relationship_type, relationship_dir and period. See README.md in the repository for sheet-by-sheet documentation.",
+  "title": "nodes85+edges(p1-p4): 85-node, four-period historical social network dataset for Chapters 1–2",
+  "description": "中文：本数据集为《澄观华严帝网之网诠释学：义理与框架》第一、二、九章实证部分的基础数据。含 85 位人物（僧 46／官 30／帝 9）的节点表、746 条有向关系记录、352 对去重无向边，分四期（P1—P4）；另附节点地理属性、身份编码，以及 CBETA 检索导出与按经统计表（帝网、因陀罗网、六相、十玄门）。字段、口径与版本甄别见包内《数据字典与版本说明.md》。注意：正式边表为 edges_746（746 条），另有 edges_352（去重表）；复算时两表不可换用。包内 cbeta/ 子集由 CBETA 电子佛典检索导出（仅含经卷定位，不含正文），依 CBETA 原授权按 CC BY-NC-SA 4.0 提供；其余数据按 CC BY 4.0 提供。\n\nEnglish: This dataset underpins the quantitative sections of Chengguan's Huayan Indra-net Hermeneutics: Doctrine and Framework (Chapters 1, 2 and 9). It contains an 85-node table (46 monks, 30 officials, 9 emperors), 746 directed relation records, 352 deduplicated undirected edges across four periods (P1-P4), node geographies and status codes, plus CBETA search exports and per-scripture counts. Field definitions, counting conventions and version disambiguation are given in the accompanying data dictionary. The official edge table is edges_746 (746 records); the file also carries edges_352 (deduplicated table). The two must not be interchanged. The cbeta/ subset consists of CBETA search exports (locations only, no canonical text) and is provided under CC BY-NC-SA 4.0; the remainder of the dataset is provided under CC BY 4.0.",
   "creators": [
     {
       "name": "Shi, Chang Hui"
     }
   ],
   "keywords": [
-    "social network analysis",
+    "Huayan Buddhism",
+    "Chengguan",
+    "Indra's net",
     "historical social network",
-    "Buddhist studies",
-    "Tang dynasty",
-    "network data",
-    "dissertation"
+    "Tang dynasty Buddhism",
+    "CBETA"
   ],
   "license": "cc-by-4.0",
   "upload_type": "dataset",
   "access_right": "open",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "related_identifiers": [
     {
       "identifier": "https://github.com/slx028/cgsc_dissertation",

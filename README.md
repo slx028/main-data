@@ -1,44 +1,65 @@
-# nodes85+edges(p1-p4) — Chapter 2 historical social network dataset
+# nodes85+edges(p1-p4) — historical social network dataset (v1.1.0)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25792594.svg)](https://doi.org/10.5281/zenodo.25792594)
 
-Network dataset for Chapter 2 of the dissertation: an 85-node historical social
-network with four periods (P1–P4) and cumulative edge lists.
+Dataset underlying the quantitative sections of *Chengguan's Huayan Indra-net
+Hermeneutics: Doctrine and Framework* (Chapters 1, 2 and 9).
 
-## File
+**v1.1.0** — 85 nodes (46 monks, 30 officials, 9 emperors), 746 directed
+relation records, 352 deduplicated undirected edges, four periods (P1–P4),
+plus node geographies, status codes, and CBETA search exports / per-scripture
+counts.
 
-`nodes85+edges(p1-p4).xlsx` (122,455 bytes) — a single Excel workbook with 13 sheets.
+## Repository contents
 
-## Workbook contents
+| File | Description |
+|---|---|
+| `01_dataset_v1.1.0.zip` | Dataset package (276,005 bytes): `nodes85+edges(p1-p4).xlsx`, `节点属性矩阵.csv`, `cbeta/` (7 files), `数据字典与版本说明.md` |
+| `02_software_v1.0.0.zip` | Reproduction code package (2,162,008 bytes, MIT): `R_models_ch09/`, `Python_ch01_ch02/`, `verification/`, README, CITATION.cff, `requirements.txt`, `sessionInfo.txt` |
+| `nodes85+edges(p1-p4).xlsx` | Workbook extracted from the v1.1.0 dataset package (12 sheets) |
+| `数据字典与版本说明.md` | Data dictionary: field definitions, counting conventions, version disambiguation — **read this first** |
+| `CITATION.cff`, `LICENSE`, `.zenodo.json` | Citation metadata, license, Zenodo deposit metadata |
 
-| Sheet | Rows (incl. header) | Description |
+## Workbook contents (`nodes85+edges(p1-p4).xlsx`, 12 sheets)
+
+| Sheet | Data rows | Description |
 |---|---|---|
-| `nodes_total` | 86 | 85 nodes with 15 attributes: `id`, `Label`, `id_CB_HSNA`, 身份, `birth_year`, `death_year`, `Time`, `specialty`, `place_of_origin`, `place_of_burial`, `sect`, 曾任最高官职, 官职归类, 官职核心特征 |
-| `nodes_坐标` | 86 | Node geographic information: 出生地, 主要活动地, 出生地经度/纬度, 所属道, 所属道_经度/纬度 |
-| `edges_746` | 747 | Cumulative edge list (746 edges) |
-| `edges_607` | 607 | Cumulative edge list (607 edges) |
-| `edges_352` | 353 | Cumulative edge list (352 edges) |
-| `P1_nodes` / `P1_edges` | 24 / 46 | Period 1 sub-network: 23 nodes, 45 edges |
-| `P2_nodes` / `P2_edges` | 66 / 220 | Period 2 sub-network: 65 nodes, 219 edges |
-| `P3_nodes` / `P3_edges` | 58 / 254 | Period 3 sub-network: 57 nodes, 253 edges |
-| `P4_nodes` / `P4_edges` | 45 / 230 | Period 4 sub-network: 44 nodes, 229 edges |
+| `nodes_total` | 85 | Nodes with 15 attributes: `id` (`EM` emperor / `MA` official / `MO` monk), `Label`, `id_CB_HSNA`, 身份, `birth_year`, `death_year`, `Time`, `specialty`, `place_of_origin`, `place_of_burial`, `sect`, 曾任最高官职, 官职归类, 官职核心特征 |
+| `nodes_坐标` | 85 | Geographic attributes for the ten-circuit (十道) system: 出生地, 主要活动地, 出生地经度/纬度, 所属道, 所属道_经度/纬度 |
+| `edges_746` | 746 | **Official edge table.** Directed relation records; deduplicated to 352 undirected pairs |
+| `edges_352` | 352 | Deduplicated undirected edge table |
+| `P1_nodes` / `P1_edges` | 23 / 45 | Period 1 sub-network |
+| `P2_nodes` / `P2_edges` | 65 / 219 | Period 2 sub-network |
+| `P3_nodes` / `P3_edges` | 57 / 253 | Period 3 sub-network |
+| `P4_nodes` / `P4_edges` | 44 / 229 | Period 4 sub-network |
 
 Edge tables share the columns `source`, `target`, `label_s`, `label_t`,
 `relationship_type`, `relationship_dir`, `period`. Period node tables contain
 `id`, `label`, `occupation`, `birth_year`, `death_year`.
 
+### Important usage notes
+
+- The official edge table is **`edges_746`** (746 records). `edges_352` is the
+  deduplicated table; the two must not be interchanged when replicating results.
+- `period` can be multi-valued (e.g. `P2,P3`), meaning the relation spans both
+  periods. Subset by containment (e.g. `grepl("P2", period)`), not exact match.
+- Merge parallel edges before computing statistics; see `数据字典与版本说明.md`.
+
 ## License
 
-[CC BY 4.0](LICENSE) — see `LICENSE`.
+- **Dataset** (`01_dataset_v1.1.0.zip`, `nodes85+edges(p1-p4).xlsx` and the
+  extracted files, except `cbeta/`): [CC BY 4.0](LICENSE).
+- **`cbeta/` subset** (CBETA search exports, locations only, no canonical
+  text; and the per-scripture count tables): **CC BY-NC-SA 4.0**, per CBETA's
+  original licensing. Attribute CBETA (https://cbeta.org) when reusing.
+- **Software package** (`02_software_v1.0.0.zip`): **MIT** (see the LICENSE
+  inside the package).
 
 ## Citation
-
-If you use this dataset, please cite it as described in
-[`CITATION.cff`](CITATION.cff).
 
 **Concept DOI (all versions):** [10.5281/zenodo.25792594](https://doi.org/10.5281/zenodo.25792594)  
 **Version 1.0.0 DOI:** [10.5281/zenodo.25792595](https://doi.org/10.5281/zenodo.25792595)
 
-> Shi, Chang Hui. (2026). *nodes85+edges(p1-p4): 85-node, four-period historical
-> social network dataset for Chapter 2* (Version 1.0.0) [Data set]. Zenodo.
+> Shi, C. H. (2026). *nodes85+edges(p1-p4): 85-node, four-period historical
+> social network dataset for Chapters 1–2* (Version 1.1.0) [Data set]. Zenodo.
 > https://doi.org/10.5281/zenodo.25792594

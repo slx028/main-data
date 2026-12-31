@@ -22,3 +22,11 @@ Under the following terms:
     anything the license permits.
 
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Scope note (v1.1.0): This CC BY 4.0 license applies to the dataset package
+except its cbeta/ subset. The cbeta/ subset (CBETA search exports containing
+only canonical-text locations, plus the per-scripture count tables) is
+provided under CC BY-NC-SA 4.0 per CBETA's original licensing; attribute
+CBETA (https://cbeta.org) when reusing it. The software package
+02_software_v1.0.0.zip is licensed separately under the MIT License (see the
+LICENSE file inside that package).
