@@ -58,6 +58,7 @@ Edge tables share the columns `source`, `target`, `label_s`, `label_t`,
 ## Citation
 
 **Concept DOI (all versions):** [10.5281/zenodo.25792594](https://doi.org/10.5281/zenodo.25792594)  
+**Version 1.1.0 DOI:** [10.5281/zenodo.25817875](https://doi.org/10.5281/zenodo.25817875) — [Zenodo record](https://zenodo.org/records/25817875)  
 **Version 1.0.0 DOI:** [10.5281/zenodo.25792595](https://doi.org/10.5281/zenodo.25792595)
 
 > Shi, C. H. (2026). *nodes85+edges(p1-p4): 85-node, four-period historical

@@ -12,6 +12,10 @@ authors:
 repository-code: "https://github.com/slx028/main-data"
 url: "https://github.com/slx028/main-data"
 doi: "10.5281/zenodo.25792594"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25817875"
+    description: "Version 1.1.0 DOI"
 abstract: >-
   Dataset underlying the quantitative sections of the dissertation
   "Chengguan's Huayan Indra-net Hermeneutics: Doctrine and Framework"
